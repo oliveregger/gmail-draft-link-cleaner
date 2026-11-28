@@ -51,3 +51,7 @@ To stop it, run **`uninstall`** (or delete the trigger under **Triggers**).
 
 - `Code.gs`: the script (`cleanDrafts`, `install`, `uninstall`, `selfTest`)
 - `appsscript.json`: manifest (V8 runtime, advanced Gmail service v1, OAuth scopes)
+
+## License
+
+[Apache License 2.0](LICENSE)
